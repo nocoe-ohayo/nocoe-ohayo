@@ -5,91 +5,65 @@
 
 🎄 ❄ 🎅 ❄ 🎄 ❄ 🎅 ❄ 🎄
 
-
 # 🎄 nocoe ❄️🎅
 
-**android / binary reverse engineering · python tools**
+**android / binary reverse engineering · python**
 
-拆 APK，写工具。 / I take binaries apart and write tools about it.
+### I take binaries apart and build tools that do it for me.
 
-[![X](https://img.shields.io/badge/X-%40zi__lv92597-black?style=flat-square&logo=x)](https://x.com/zi_lv92597)
-[![YouTube](https://img.shields.io/badge/YouTube-%40nocoey-red?style=flat-square&logo=youtube)](https://www.youtube.com/@nocoey)
-[![TikTok](https://img.shields.io/badge/TikTok-%40kxuho825e4-black?style=flat-square&logo=tiktok)](https://www.tiktok.com/@kxuho825e4)
+<sub>拆 APK，写工具。</sub>
 
-📍 United States
+📍 Yibin, Sichuan, China
 
 </div>
 
 ---
 
-## 关于我 / About
+## 🧭 About
 
-<img align="right" src="https://raw.githubusercontent.com/nocoe-ohayo/nocoe-ohayo/main/assets/side.webp?v=nachoneko-xmas2026" width="260" alt="nachoneko style">
+<sub>关于我</sub>
 
-平时研究 Android 安全和二进制逆向，工具都开源在下面。
+**I reverse-engineer Android apps and native binaries, read packets, and build privacy tooling — mostly in Python.**<br><sub>做 Android 与二进制逆向、流量分析与隐私工具，主要用 Python。</sub>
 
-I dig into Android security and binary reverse engineering, and the tools are all open source below.
+- 🔍 **APK / DEX / native `.so` reverse engineering, taint-path tracing**<br><sub>APK / DEX / native `.so` 逆向，污点路径追踪</sub>
+- 🧩 **ELF / Mach-O / PE parsing, disassembly, pseudo-C recovery**<br><sub>ELF / Mach-O / PE 解析，反汇编，伪 C 还原</sub>
+- 📡 **Deep PCAP analysis — TLS / HTTP2 / DNS**<br><sub>PCAP 深度分析，TLS / HTTP2 / DNS</sub>
+- 🛡️ **Privacy SDK fingerprinting, metadata scrubbing**<br><sub>隐私 SDK 指纹，元数据清理</sub>
 
-- 🔍 APK / DEX / native .so 逆向，污点路径追踪
-- 🧩 ELF / Mach-O / PE 解析，反汇编，伪 C 还原
-- 📡 PCAP 深度分析，TLS / HTTP2 / DNS
-- 🛡️ 隐私 SDK 指纹，元数据清理
+---
 
-## 技术栈 / Stack
+## 🧰 Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1B?style=flat-square&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<sub>项目</sub>
 
-大多是零依赖 Python。能不装就不装。
+### [matryoshka](https://github.com/nocoe-ohayo/matryoshka) — unpacker <sub>脱壳器</sub>
+**Multi-format unpacker — peels nested APK / ELF / ZIP / 7z / RAR, decrypts encrypted ZIPs, then deep-analyzes the inner ELF.**<br><sub>多格式脱壳器 —— 剥 APK / ELF / ZIP / 7z / RAR 嵌套、解密加密 ZIP，再深度分析内层 ELF。</sub>
 
-Mostly zero-dependency Python. If it can run without installs, it does.
+### [retools](https://github.com/nocoe-ohayo/retools) — RE toolkit <sub>逆向工具箱</sub>
+**One CLI for ELF / Mach-O / PE parsing, disassembly and pseudo-C recovery — no Ghidra required.**<br><sub>一条命令解析 ELF / Mach-O / PE、反汇编、还原伪 C —— 无需 Ghidra。</sub>
 
-## 代表项目 / Projects
+### [apk_taint](https://github.com/nocoe-ohayo/apk_taint) — APK taint analysis <sub>APK 污点分析</sub>
+**Static taint tracking for APKs — traces source→sink data flows through smali and reports the exact paths.**<br><sub>APK 静态污点追踪 —— 在 smali 中追踪 source→sink 数据流并报告具体路径。</sub>
 
-### [matryoshka](https://github.com/nocoe-ohayo/matryoshka)
-全格式逆向工具。APK 入口到危险 API 的污点路径、DEX 结构化反编译、ARM64/x86-64 反汇编和伪 C、PCAP 深挖，一个工具全包。
+### [pcap-insight](https://github.com/nocoe-ohayo/pcap-insight) — PCAP analyzer <sub>PCAP 分析器</sub>
+**PCAP deep analyzer — TLS SNI / JA3, HTTP2, DNS tunneling and C2 beacon detection, with HTML reports.**<br><sub>PCAP 深度分析 —— TLS SNI / JA3、HTTP2、DNS 隧道与 C2 信标检测，输出 HTML 报告。</sub>
 
-All-format reverse engineering in one zero-dep Python tool: APK taint paths, structured DEX decompile, native disassembly + pseudo-C, deep PCAP.
+### [meta-scrub](https://github.com/nocoe-ohayo/meta-scrub) — metadata scrubber <sub>元数据清理</sub>
+**Metadata scrubber — strips EXIF / GPS / author / timestamps from images, PDFs and Office docs, byte-verified.**<br><sub>元数据清理 —— 剥离图片、PDF 与 Office 文档的 EXIF / GPS / 作者 / 时间戳，字节级校验。</sub>
 
-### [apkhawk](https://github.com/nocoe-ohayo/apkhawk)
-APK / IPA 静态扫描，165 条规则。还能按命中结果生成 Frida hook。
+### [sdk-fingerprint](https://github.com/nocoe-ohayo/sdk-fingerprint) — SDK fingerprinting <sub>SDK 指纹识别</sub>
+**Privacy SDK fingerprinting — detects embedded trackers in APKs and scores the privacy risk.**<br><sub>隐私 SDK 指纹 —— 检测 APK 内嵌追踪器并评估隐私风险。</sub>
 
-Static APK/IPA scanner, 165 rules, plus Frida hook generation from findings.
+---
 
-### [metaxray](https://github.com/nocoe-ohayo/metaxray)
-文件元数据审计和清理，浏览器里就能跑，不上传。
+## 📌 Pinned
 
-Metadata auditor/sanitizer for 30+ formats. Runs locally, nothing uploaded.
+<sub>置顶</sub>
 
-### [cn-sdk-atlas](https://github.com/nocoe-ohayo/cn-sdk-atlas)
-国内 SDK 指纹识别和隐私声明对账。
-
-Chinese SDK fingerprinting and privacy-declaration reconciliation.
-
-### [fridge-of-disappointment](https://github.com/nocoe-ohayo/fridge-of-disappointment)
-输入冰箱里有的食材，推荐一道你什么都没有的菜。0% 匹配才是最佳推荐。
-
-Enter what you have. Get a recipe you cannot make. 0% match is the best result.
-
-## 数据 / Snapshot
+**See the pinned repositories below. 👇**<br><sub>置顶仓库见下方。</sub>
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=nocoe-ohayo&show_icons=true&hide_border=true)
-![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nocoe-ohayo&layout=compact&hide_border=true)
+<sub>Artwork credit: nachoneko (甘城なつき) fan art — for personal profile decoration only.</sub>
 
 </div>
-
-## 联系 / Find me
-
-- X: [@zi_lv92597](https://x.com/zi_lv92597)
-- YouTube: [@nocoey](https://www.youtube.com/@nocoey)
-- TikTok: [@kxuho825e4](https://www.tiktok.com/@kxuho825e4)
-
----
-
-🏅 [HackerRank — Software Engineer](https://www.hackerrank.com/certificates/da46af7f418a) · Nov 14, 2026
-<sub>Artwork credit: nachoneko by tousaki · via Dospara</sub>
