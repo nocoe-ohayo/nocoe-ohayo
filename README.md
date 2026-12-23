@@ -2,6 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/nocoe-ohayo/nocoe-ohayo/main/assets/banner.webp?v=nachoneko-xmas2026" width="100%" alt="nachoneko style banner">
 
+🎄 ❄ 🎅 ❄ 🎄 ❄ 🎅 ❄ 🎄
+
 
 # 🎄 nocoe ❄️🎅
 
@@ -89,3 +91,4 @@ Enter what you have. Get a recipe you cannot make. 0% match is the best result.
 ---
 
 🏅 [HackerRank — Software Engineer](https://www.hackerrank.com/certificates/da46af7f418a) · Nov 14, 2026
+<sub>Artwork credit: nachoneko by tousaki · via Dospara</sub>
