@@ -1,9 +1,9 @@
 <div align="center">
 
-# nocoe
-🌸🐾✨nachoneko·千夏✨🐾🌸
+<img src="assets/banner.webp" width="100%" alt="nachoneko style banner">
 
-(=^･ω･^=)♡
+
+# nocoe
 
 **android / binary reverse engineering · python tools**
 
@@ -20,6 +20,8 @@
 ---
 
 ## 关于我 / About
+
+<img align="right" src="assets/side.webp" width="260" alt="nachoneko style">
 
 平时研究 Android 安全和二进制逆向，工具都开源在下面。
 
@@ -43,6 +45,9 @@ I dig into Android security and binary reverse engineering, and the tools are al
 Mostly zero-dependency Python. If it can run without installs, it does.
 
 ## 代表项目 / Projects
+
+### [matryoshka](https://github.com/nocoe-ohayo/matryoshka)
+全格式逆向工具。APK 入口到危险 API 的污点路径、DEX 结构化反编译、ARM64/x86-64 反汇编和伪 C、PCAP 深挖，一个工具全包。
 
 All-format reverse engineering in one zero-dep Python tool: APK taint paths, structured DEX decompile, native disassembly + pseudo-C, deep PCAP.
 
