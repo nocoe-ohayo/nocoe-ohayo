@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nocoe-ohayo/nocoe-ohayo/main/assets/banner.webp?v=nachoneko-xmas2026" width="100%" alt="nachoneko style banner">
+<img src="https://raw.githubusercontent.com/nocoe-ohayo/nocoe-ohayo/main/assets/banner-snow.webp?v=nachoneko-xmas2026" width="100%" alt="nachoneko style banner">
 
 🎄 ❄ 🎅 ❄ 🎄 ❄ 🎅 ❄ 🎄
 
