@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.webp?v=nachoneko-xmas2026" width="100%" alt="nachoneko style banner">
+<img src="https://raw.githubusercontent.com/nocoe-ohayo/nocoe-ohayo/main/assets/banner.webp?v=nachoneko-xmas2026" width="100%" alt="nachoneko style banner">
 
 
 # 🎄 nocoe ❄️🎅
@@ -21,7 +21,7 @@
 
 ## 关于我 / About
 
-<img align="right" src="assets/side.webp?v=nachoneko-xmas2026" width="260" alt="nachoneko style">
+<img align="right" src="https://raw.githubusercontent.com/nocoe-ohayo/nocoe-ohayo/main/assets/side.webp?v=nachoneko-xmas2026" width="260" alt="nachoneko style">
 
 平时研究 Android 安全和二进制逆向，工具都开源在下面。
 
