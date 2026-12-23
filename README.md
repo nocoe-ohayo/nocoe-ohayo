@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Privacy-First-FFB3C6?style=for-the-badge" alt="Privacy First" />
 </p>
 
-**📍 Yibin, Sichuan, China**　·　**🎧 Now loading: APKs, packets & pink terminals…**
+**📍 United States**　·　**🎧 Now loading: APKs, packets & pink terminals…**
 
 <sub>宜宾 · 正在载入 APK、流量包与粉色终端……</sub>
 
