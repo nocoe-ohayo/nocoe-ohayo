@@ -12,7 +12,7 @@
 
 **android / binary reverse engineering · python**
 
-### 🪄 I take binaries apart and build tools that do it for me. 🪄
+### 🪄 I take APKs and binaries apart and build tools that do it for me — today, too, I'll pull them apart until they're crystal clear. 🪄
 
 <sub>拆 APK，写工具。今天也要把二进制拆得明明白白。</sub>
 
@@ -25,7 +25,7 @@
 
 **📍 United States**　·　**🎧 Now loading: APKs, packets & pink terminals…**
 
-<sub>宜宾 · 正在载入 APK、流量包与粉色终端……</sub>
+<sub>美国 · 正在载入 APK、流量包与粉色终端……</sub>
 
 `✦ ──────────────── ♡ ──────────────── ✦`
 
@@ -33,7 +33,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/nocoe-ohayo/nocoe-ohayo/main/assets/side.webp" width="240" alt="nachoneko side art" />
 
-## 🌸 About Me
+## 🌸 About Me — Character Profile
 
 <sub>关于我 · 角色介绍</sub>
 
@@ -48,7 +48,7 @@
 | 🎀 Character Sheet | ✨ Details |
 | :--- | :--- |
 | **Class** <sub>职业</sub> | **Binary Reverse Engineer** <sub>二进制逆向工程师</sub> |
-| **Main Weapon** <sub>主武器</sub> | **Python** 🐍 <sub>还有耐心与十六进制编辑器</sub> |
+| **Main Weapon** <sub>主武器</sub> | **Python** 🐍 **+ patience & a hex editor** <sub>还有耐心与十六进制编辑器</sub> |
 | **Guild** <sub>公会</sub> | **Android · ELF · Mach-O · PE** |
 | **Special Move** <sub>必杀技</sub> | **Unpack → Trace → Explain** <sub>脱壳 → 追踪 → 讲清楚</sub> |
 | **Weakness** <sub>弱点</sub> | **Obfuscated code with no symbols** <sub>无符号的混淆代码</sub> |
@@ -57,7 +57,7 @@
 
 ---
 
-## 🪄 Skill Tree
+## 🪄 Skill Tree — Fully Maxed Out
 
 <sub>技能树 · 点满的那种</sub>
 
@@ -73,7 +73,7 @@
 
 `HP ██████████ 100%`　`MP ████████░░ 80%`　`CURIOSITY ██████████ MAX`
 
-<sub>好奇心已满格，无法继续升级。</sub>
+**Curiosity is maxed out — no further leveling up.**<br><sub>好奇心已满格，无法继续升级。</sub>
 
 </div>
 
@@ -172,7 +172,7 @@
 
 ---
 
-## ✨ How I Work
+## ✨ How I Work — My Spellcasting Workflow
 
 <sub>工作方式 · 魔法咏唱流程</sub>
 
@@ -202,7 +202,7 @@
 
 <sub>置顶</sub>
 
-### **See the pinned repositories below. 👇**
+### **See the pinned repositories below — step through the portal. 👇**
 
 <sub>置顶仓库见下方，点进去就是传送门。</sub>
 
@@ -210,7 +210,7 @@
 
 <img src="https://raw.githubusercontent.com/nocoe-ohayo/nocoe-ohayo/main/assets/disc-wide.gif" width="100%" alt="disc wide" />
 
-### 🌸 Thanks for stopping by! 🌸
+### 🌸 Thanks for stopping by — may all your binaries come with symbol tables! 🌸
 
 <sub>感谢路过，愿你的二进制都有符号表。</sub>
 
