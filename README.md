@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.webp?v=black" width="100%" alt="nachoneko style banner">
+<img src="assets/banner.webp?v=nachoneko-xmas2026" width="100%" alt="nachoneko style banner">
 
 
-# nocoe
+# 🎄 nocoe ❄️🎅
 
 **android / binary reverse engineering · python tools**
 
@@ -21,7 +21,7 @@
 
 ## 关于我 / About
 
-<img align="right" src="assets/side.webp?v=black" width="260" alt="nachoneko style">
+<img align="right" src="assets/side.webp?v=nachoneko-xmas2026" width="260" alt="nachoneko style">
 
 平时研究 Android 安全和二进制逆向，工具都开源在下面。
 
