@@ -31,7 +31,7 @@
 
 </div>
 
-<img align="right" src="assets/side.webp" width="240" alt="nachoneko side art" />
+<img align="right" src="assets/side.jpg" width="240" alt="nachoneko side art" />
 
 ## 🌸 About Me — Character Profile
 
