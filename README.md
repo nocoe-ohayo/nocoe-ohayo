@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner-snow-small.gif" width="100%" alt="nachoneko style banner" />
+<img src="https://cdn.jsdelivr.net/gh/nocoe-ohayo/nocoe-ohayo@main/assets/banner-snow-small.gif" width="100%" alt="nachoneko style banner" />
 
-<img src="assets/disc-wide-small.gif" width="100%" alt="disc wide" />
+<img src="https://cdn.jsdelivr.net/gh/nocoe-ohayo/nocoe-ohayo@main/assets/disc-wide-small.gif" width="100%" alt="disc wide" />
 
 ### ✧･ﾟ: *✧･ﾟ:*　🌸　*:･ﾟ✧*:･ﾟ✧
 
@@ -31,7 +31,7 @@
 
 </div>
 
-<img align="right" src="assets/side.jpg" width="240" alt="nachoneko side art" />
+<img align="right" src="https://cdn.jsdelivr.net/gh/nocoe-ohayo/nocoe-ohayo@main/assets/side.jpg" width="240" alt="nachoneko side art" />
 
 ## 🌸 About Me — Character Profile
 
@@ -208,7 +208,7 @@
 
 <div align="center">
 
-<img src="assets/disc-wide-small.gif" width="100%" alt="disc wide" />
+<img src="https://cdn.jsdelivr.net/gh/nocoe-ohayo/nocoe-ohayo@main/assets/disc-wide-small.gif" width="100%" alt="disc wide" />
 
 ### 🌸 Thanks for stopping by — may all your binaries come with symbol tables! 🌸
 
